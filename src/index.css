@@ -1,0 +1,86 @@
+/* src/index.css */
+
+:root {
+  --primary-color: #3498db; /* Blue */
+  --secondary-color: #2c3e50; /* Dark Blue/Gray */
+  --background-color: #f4f7f6; /* Light Gray */
+  --text-color: #333;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  margin: 0;
+  padding: 0;
+}
+
+.portfolio-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* --- Header Styling --- */
+.header-section {
+  text-align: center;
+  padding: 40px 0;
+  background-color: var(--secondary-color);
+  color: white;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.header-section h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+.tagline {
+  font-style: italic;
+  opacity: 0.8;
+}
+
+/* --- Section Styling --- */
+main section {
+  background-color: white;
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main section h2 {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--primary-color);
+  padding-bottom: 5px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* --- Hobbies List Styling --- */
+.hobbies-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.hobbies-section li {
+  margin-bottom: 10px;
+}
+
+/* --- Skills Styling --- */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9em;
+}
